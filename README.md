@@ -77,8 +77,9 @@ You and/or your AI can easily in this codespace create and run code in these lan
 - openehr-assistant from https://cadasto.github.io/openehr-assistant/
 - local SCT SNOMED CT tools that include an MCP server for your AI agents
 
-This repository includes two homegrown experimental (fairly untested) rudimentary reusable AI skills for the local `sct` MCP tools:
-
+This repository currently includes a translation skill...
+- [Swedish openEHR archetype translation](.github/skills/sv-archetype-translation/SKILL.md) See instructions in https://github.com/regionstockholm/informatik-02-codespace-template/tree/main/translation-guidelines
+...and two homegrown experimental (fairly untested) rudimentary reusable AI skills for the local `sct` MCP tools:
 - [SNOMED CT term mapping](.github/skills/snomed-term-mapping/SKILL.md) maps proprietary term lists to existing concepts and flags uncertain results or `NO_MAP` items for review.
 - [SNOMED CT concept modelling](.github/skills/snomed-concept-modelling/SKILL.md) turns unresolved items into a validated post-coordinated expression and a separate draft proposal for the responsible authoring or National Release Center process.
 
