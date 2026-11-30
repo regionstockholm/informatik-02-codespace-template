@@ -78,11 +78,11 @@ You and/or your AI can easily in this codespace create and run code in these lan
 - local SCT SNOMED CT tools that include an MCP server for your AI agents
 
 This repository currently includes a translation skill...
-- [Swedish openEHR archetype translation](.github/skills/sv-archetype-translation/SKILL.md) See instructions in [Translation guidelines](/translation-guidelines)
+- [Swedish openEHR archetype translation skill](.github/skills/sv-archetype-translation/SKILL.md)
   
 ...and two homegrown experimental (fairly untested) rudimentary reusable AI skills for the local `sct` MCP tools:
-- [SNOMED CT term mapping](.github/skills/snomed-term-mapping/SKILL.md) maps proprietary term lists to existing concepts and flags uncertain results or `NO_MAP` items for review.
-- [SNOMED CT concept modelling](.github/skills/snomed-concept-modelling/SKILL.md) turns unresolved items into a validated post-coordinated expression and a separate draft proposal for the responsible authoring or National Release Center process.
+- [SNOMED CT term mapping skill](.github/skills/snomed-term-mapping/SKILL.md) maps proprietary term lists to existing concepts and flags uncertain results or `NO_MAP` items for review.
+- [SNOMED CT concept modelling skill](.github/skills/snomed-concept-modelling/SKILL.md) turns unresolved items into a validated post-coordinated expression and a separate draft proposal for the responsible authoring or National Release Center process.
 
 These skills support terminology work; they do not approve mappings, mint new SCTIDs, or replace clinical and terminology-authoring review.
 
