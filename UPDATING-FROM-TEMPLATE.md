@@ -45,3 +45,21 @@ That overwrites those folders in your working tree with the template versions; a
 Later runs: if `git merge upstream/main` prints **`Already up to date.`**, your branch already contains the template commits you merged previously. Use `git log --oneline main..upstream/main` to see template commits you have not merged yet.
 
 You only need the steps above; there is no requirement to merge on every template change. Cherry-pick individual commits if you only want part of an update.
+
+## Suggesting a change to the template
+
+A repository created with **Use this template** is not a fork, but you can still suggest improvements to the template maintainers. You do not need to merge the template history into your repository or have write access to the template repository.
+
+1. Make the proposed change in your own clone. Keep it focused on the files and changes that should go into the template. Review the diff, and make sure it does not include personal settings, secrets, or unrelated project changes.
+2. If the change is not committed yet, create a patch file from your tracked changes:
+
+   ```bash
+   git diff --binary > template-suggestion.patch
+   ```
+
+   To include only selected paths, add them after `--`, for example `git diff --binary -- .devcontainer/ .github/ > template-suggestion.patch`. Untracked new files are not included by `git diff`; mention them in the issue or add them to the patch separately.
+3. Open an issue in [the template repository](https://github.com/regionstockholm/informatik-02-codespace-template/issues) explaining the problem and why the change would help. If issues are enabled, attach `template-suggestion.patch` to the issue (for example, drag the file into the issue description) or paste the diff in a fenced code block. Include the relevant file paths and any context the maintainers need to review it.
+
+You can create the patch yourself or ask an AI assistant to draft one from your description. For example, ask it to propose a focused change to specific template files and produce a unified diff/patch. Review the proposed changes carefully, test them where practical, and create or verify the patch in your clone before submitting it. Do not share secrets or private information with an AI tool.
+
+An issue with a patch is a proposal for the maintainers to review and apply; it does not automatically change the template or create a pull request. If you want to submit a change for direct review and merging, fork the template repository, commit the change in your fork, and open a pull request to the template.
